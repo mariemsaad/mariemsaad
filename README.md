@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**mariemsaad/mariemsaad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+const maryem = {
+  name: "Maryem Saad",
+  role: ["Full Stack Developer", "Chatbot Developer"],
+  location: "Morocco 🇲🇦",
+  frontend: ["HTML5", "CSS3", "JavaScript", "React.js", "Tailwind CSS"],
+  backend: ["Node.js", "Express.js", "Symfony"],
+  databases: ["MongoDB", "MySQL"],
+  chatbot: ["Flow XO", "Wati", "WhatsApp Business"],
+  tools: ["Git", "GitHub", "VS Code", "Vite", "Postman"],
+  currentlyLearning: ["Advanced React", "TypeScript", "MERN Stack", "AI"],
+  interests: ["Full Stack Development", "AI & Automation"]
+};
